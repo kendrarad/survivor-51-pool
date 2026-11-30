@@ -47,8 +47,8 @@
 
 const SURVIVOR_DATA = {
   season: 51,
-  lastUpdated: "2026-11-23",
-  episodeCount: 8, // number of SCORED episodes (episode 2 is scored episode #1)
+  lastUpdated: "2026-11-30",
+  episodeCount: 9, // number of SCORED episodes (episode 2 is scored episode #1)
   actualWinner: null,
 
   // Episode 1 (unscored): Toka lost immunity, voted out Aaliyah 6-2 (Jenna had the other 2).
@@ -125,28 +125,37 @@ const SURVIVOR_DATA = {
   //   the coin landed on water, and he became the third juror. Carter holds an idol, unplayed.
   //   No vote nullified. Eric gave his extra vote back to Cristian, unplayed. Zero-vote credit
   //   (+2) to all nine remaining (no vote breakdown in the recap; assumed).
+  // Episode 10 (scored): double-tribal episode. Mike won the reward challenge (balance) and
+  //   individual immunity (+3); Cristian, Maggie, and Sharonda tagged along on the PB&J reward
+  //   (no reward credit, per Journey/Summit convention). Tribal 1 (final 9): Maggie voted out
+  //   7-1-1 (Devin and Jelly each got one vote; Thien An voted Devin, Jelly voted Maggie).
+  //   Tribal 2 (final 8): Sharonda's plan split the Salt Alliance and Carter was voted out 5-2-1
+  //   with an idol in his pocket, unplayed (Thien An got 2, Mike 1). No vote nullified. Zero-vote
+  //   credit (+2 per tribal): tribal 1 to Thien An, Carter, Cristian, Eric, Mike, Sharonda;
+  //   tribal 2 to Cristian, Devin, Eric, Jelly, Sharonda. Carter gets +1 outlast for outlasting
+  //   Maggie at tribal 1.
   contestants: [
     { name: "Aaliyah Puglia",            status: "eliminated", eliminatedEpisode: 1, outwit: [], outplay: [], outlast: [] },
     { name: "Alexis Levine",             status: "eliminated", eliminatedEpisode: 5, outwit: [2, 0, 0, 0], outplay: [0, 2, 0, 0], outlast: [1, 1, 1, 0] },
-    { name: "An \"Thien An\" Nguyen",    status: "active", eliminatedEpisode: null, outwit: [0, 2, 0, 0, 0, 2, 2, 2], outplay: [2, 0, 1, 2, 1, 1, 0, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "An \"Thien An\" Nguyen",    status: "active", eliminatedEpisode: null, outwit: [0, 2, 0, 0, 0, 2, 2, 2, 2], outplay: [2, 0, 1, 2, 1, 1, 0, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Ana Sani",                  status: "eliminated", eliminatedEpisode: 2, outwit: [0], outplay: [0], outlast: [0] },
-    { name: "Angelica \"Jelly\" Loblack",status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 2, 2, 2, 3, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Angelica \"Jelly\" Loblack",status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 2, 2, 2, 3, 2, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Brady Booker",              status: "eliminated", eliminatedEpisode: 7, outwit: [0, 2, 0, 0, 0, 0], outplay: [2, 0, 1, 2, 1, 1], outlast: [1, 1, 1, 1, 1, 0] },
-    { name: "Carter Krull",              status: "active", eliminatedEpisode: null, outwit: [2, 2, 0, 0, 0, 2, 3, 2], outplay: [0, 0, 1, 2, 1, 1, 0, 2], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
-    { name: "Cristian Chavez",           status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 3, 2], outplay: [0, 2, 2, 0, 1, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Carter Krull",              status: "eliminated", eliminatedEpisode: 10, outwit: [2, 2, 0, 0, 0, 2, 3, 2, 2], outplay: [0, 0, 1, 2, 1, 1, 0, 2, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Cristian Chavez",           status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 3, 2, 4], outplay: [0, 2, 2, 0, 1, 0, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Danny \"Kilby\" Kilby",     status: "eliminated", eliminatedEpisode: 8, outwit: [0, 0, 0, 2, 0, 2, 0], outplay: [2, 0, 2, 0, 1, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
-    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
-    { name: "Eric Macksoud",             status: "active", eliminatedEpisode: null, outwit: [0, 0, 0, 2, 0, 0, 2, 2], outplay: [0, 2, 2, 0, 1, 1, 0, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Eric Macksoud",             status: "active", eliminatedEpisode: null, outwit: [0, 0, 0, 2, 0, 0, 2, 2, 4], outplay: [0, 2, 2, 0, 1, 1, 0, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Jenna Doore",               status: "eliminated", eliminatedEpisode: 4, outwit: [0, 2, 0], outplay: [2, 0, 0], outlast: [1, 1, 0] },
     { name: "Kristin Flickinger",        status: "eliminated", eliminatedEpisode: 8, outwit: [2, 0, 0, 0, 0, 2, 0], outplay: [0, 2, 1, 2, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
     { name: "Lewis Kelly",               status: "eliminated", eliminatedEpisode: 9, outwit: [0, 2, 0, 0, 0, 2, 2, 0], outplay: [2, 0, 2, 0, 1, 1, 3, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 0] },
     { name: "Linnea Capobianco",         status: "eliminated", eliminatedEpisode: 5, outwit: [2, 0, 0, 0], outplay: [0, 2, 2, 0], outlast: [1, 1, 1, 0] },
-    { name: "Maggie Nestor",             status: "active", eliminatedEpisode: null, outwit: [0, 2, 0, 0, 0, 2, 2, 2], outplay: [2, 0, 1, 2, 1, 1, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
-    { name: "Mike Pinsky",               status: "active", eliminatedEpisode: null, outwit: [0, 2, 0, 0, 0, 2, 2, 2], outplay: [2, 0, 1, 2, 1, 3, 0, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Maggie Nestor",             status: "eliminated", eliminatedEpisode: 10, outwit: [0, 2, 0, 0, 0, 2, 2, 2, 0], outplay: [2, 0, 1, 2, 1, 1, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 0] },
+    { name: "Mike Pinsky",               status: "active", eliminatedEpisode: null, outwit: [0, 2, 0, 0, 0, 2, 2, 2, 2], outplay: [2, 0, 1, 2, 1, 3, 0, 1, 3], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Ori Jean-Charles",          status: "eliminated", eliminatedEpisode: 6, outwit: [2, 0, 2, 2, 0], outplay: [0, 2, 0, 0, 0], outlast: [1, 1, 1, 1, 0] },
     { name: "Patt Cannaday",             status: "eliminated", eliminatedEpisode: 3, outwit: [0, 0], outplay: [2, 0], outlast: [1, 0] },
     { name: "Rob Antonson",              status: "eliminated", eliminatedEpisode: 3, outwit: [2, 0], outplay: [0, 0], outlast: [1, 0] },
-    { name: "Sharonda Cox",              status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 2, 2], outplay: [0, 2, 2, 0, 1, 0, 3, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1] },
+    { name: "Sharonda Cox",              status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 2, 2, 4], outplay: [0, 2, 2, 0, 1, 0, 3, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
   ],
 
   // Each pool player's 3 picks + their winner/tiebreaker pick.
