@@ -139,7 +139,7 @@ const SURVIVOR_DATA = {
   //   and Jelly on the reward (no credit, per tag-along convention). Eric used his Shot in the
   //   Dark in place of his vote and received zero votes (no nullification credit). Tribal:
   //   Cristian voted out and becomes a juror, holding Carter's idol unplayed. Thien An received
-  //   votes (no zero-vote credit); zero-vote credit (+2) to Jelly, Devin, Eric, Mike, Sharonda
+  //   votes (no zero-vote credit); Devin was sent back to camp by Sharonda's ProbstPower and missed tribal (no credit); zero-vote credit (+2) to Jelly, Eric, Mike, Sharonda
   //   (no full vote breakdown in the recap; assumed). Outlast +1 for the six survivors.
   contestants: [
     { name: "Aaliyah Puglia",            status: "eliminated", eliminatedEpisode: 1, outwit: [], outplay: [], outlast: [] },
@@ -151,7 +151,7 @@ const SURVIVOR_DATA = {
     { name: "Carter Krull",              status: "eliminated", eliminatedEpisode: 10, outwit: [2, 2, 0, 0, 0, 2, 3, 2, 2], outplay: [0, 0, 1, 2, 1, 1, 0, 2, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Cristian Chavez",           status: "eliminated", eliminatedEpisode: 11, outwit: [2, 0, 0, 2, 0, 2, 3, 2, 4, 0], outplay: [0, 2, 2, 0, 1, 0, 0, 0, 2, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 0] },
     { name: "Danny \"Kilby\" Kilby",     status: "eliminated", eliminatedEpisode: 8, outwit: [0, 0, 0, 2, 0, 2, 0], outplay: [2, 0, 2, 0, 1, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
-    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2, 2, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 1, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1] },
+    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2, 2, 0], outplay: [2, 0, 0, 0, 0, 1, 0, 1, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1] },
     { name: "Eric Macksoud",             status: "active", eliminatedEpisode: null, outwit: [0, 0, 0, 2, 0, 0, 2, 2, 4, 2], outplay: [0, 2, 2, 0, 1, 1, 0, 1, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1] },
     { name: "Jenna Doore",               status: "eliminated", eliminatedEpisode: 4, outwit: [0, 2, 0], outplay: [2, 0, 0], outlast: [1, 1, 0] },
     { name: "Kristin Flickinger",        status: "eliminated", eliminatedEpisode: 8, outwit: [2, 0, 0, 0, 0, 2, 0], outplay: [0, 2, 1, 2, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
