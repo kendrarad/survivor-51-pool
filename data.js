@@ -154,6 +154,7 @@ const SURVIVOR_DATA = {
   //   no 2nd place was designated, so Devin and Eric both take the 3rd-place bonus. Outwit:
   //   +2 Devin, Jelly, Eric; +4 Sharonda. Outlast: +1 per tribal survived (Sharonda 2+3,
   //   Devin and Eric 2+1, Jelly 1, Mike 0).
+  //   Final tribal bonus (+1 outwit and +1 outplay for finalists): Sharonda +3 (winner), Devin +1.
   contestants: [
     { name: "Aaliyah Puglia",            status: "eliminated", eliminatedEpisode: 1, outwit: [], outplay: [], outlast: [] },
     { name: "Alexis Levine",             status: "eliminated", eliminatedEpisode: 5, outwit: [2, 0, 0, 0], outplay: [0, 2, 0, 0], outlast: [1, 1, 1, 0] },
@@ -164,7 +165,7 @@ const SURVIVOR_DATA = {
     { name: "Carter Krull",              status: "eliminated", eliminatedEpisode: 10, outwit: [2, 2, 0, 0, 0, 2, 3, 2, 2], outplay: [0, 0, 1, 2, 1, 1, 0, 2, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 1] },
     { name: "Cristian Chavez",           status: "eliminated", eliminatedEpisode: 11, outwit: [2, 0, 0, 2, 0, 2, 3, 2, 4, 0], outplay: [0, 2, 2, 0, 1, 0, 0, 0, 2, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 0] },
     { name: "Danny \"Kilby\" Kilby",     status: "eliminated", eliminatedEpisode: 8, outwit: [0, 0, 0, 2, 0, 2, 0], outplay: [2, 0, 2, 0, 1, 1, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
-    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2, 2, 0, 2, 2], outplay: [2, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3] },
+    { name: "Devin Way",                 status: "active", eliminatedEpisode: null, outwit: [0, 2, 2, 0, 2, 2, 3, 2, 2, 0, 2, 3], outplay: [2, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3] },
     { name: "Eric Macksoud",             status: "active", eliminatedEpisode: null, outwit: [0, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 2], outplay: [0, 2, 2, 0, 1, 1, 0, 1, 0, 0, 0, 2], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3] },
     { name: "Jenna Doore",               status: "eliminated", eliminatedEpisode: 4, outwit: [0, 2, 0], outplay: [2, 0, 0], outlast: [1, 1, 0] },
     { name: "Kristin Flickinger",        status: "eliminated", eliminatedEpisode: 8, outwit: [2, 0, 0, 0, 0, 2, 0], outplay: [0, 2, 1, 2, 0, 0, 0], outlast: [1, 1, 1, 1, 1, 1, 0] },
@@ -175,7 +176,7 @@ const SURVIVOR_DATA = {
     { name: "Ori Jean-Charles",          status: "eliminated", eliminatedEpisode: 6, outwit: [2, 0, 2, 2, 0], outplay: [0, 2, 0, 0, 0], outlast: [1, 1, 1, 1, 0] },
     { name: "Patt Cannaday",             status: "eliminated", eliminatedEpisode: 3, outwit: [0, 0], outplay: [2, 0], outlast: [1, 0] },
     { name: "Rob Antonson",              status: "eliminated", eliminatedEpisode: 3, outwit: [2, 0], outplay: [0, 0], outlast: [1, 0] },
-    { name: "Sharonda Cox",              status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 2, 2, 4, 2, 2, 4], outplay: [0, 2, 2, 0, 1, 0, 3, 0, 0, 3, 0, 3], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 5] },
+    { name: "Sharonda Cox",              status: "active", eliminatedEpisode: null, outwit: [2, 0, 0, 2, 0, 2, 2, 2, 4, 2, 2, 7], outplay: [0, 2, 2, 0, 1, 0, 3, 0, 0, 3, 0, 6], outlast: [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 5] },
   ],
 
   // Each pool player's 3 picks + their winner/tiebreaker pick.
